@@ -1,11 +1,11 @@
 <!-- utm: github / zyvorai_org (in href only) -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/hero-dark.svg?v=color3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/hero-light.svg?v=color3">
-    <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/hero-dark.svg?v=color3" alt="Zyvor: infrastructure, rebuilt from the kernel up" width="100%">
-  </picture>
+  <a href="https://zyvor.dev?utm_source=github&amp;utm_medium=zyvorai_org"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/zyvor-inception.jpg" alt="Zyvor — Own Your Stack. Virtualization, Kubernetes, and GPU infrastructure." width="100%"></a>
+</p>
+
+<p align="center">
+  Zyvor AI Labs is a member of <a href="https://www.nvidia.com/en-us/startups/">NVIDIA Inception</a>.
 </p>
 
 <p align="center">
