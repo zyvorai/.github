@@ -4,39 +4,24 @@
   <a href="https://zyvor.dev?utm_source=github&amp;utm_medium=zyvorai_org"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/zyvor-inception.jpg" alt="Zyvor — Own Your Stack. Virtualization, Kubernetes, and GPU infrastructure." width="100%"></a>
 </p>
 
-<p align="center">
-  Zyvor AI Labs is a member of <a href="https://www.nvidia.com/en-us/startups/">NVIDIA Inception</a>.
-</p>
+## Zyvor — Own Your Stack
 
-<p align="center">
-  <b>We build the infrastructure stack we always wanted:</b><br/>
-  real VMs with a real API, Kubernetes-native virtualization, eBPF networking, GPU scheduling and an offline-first edge.<br/>
-  Written in Rust and Go. Source-available under the Zyvor Production Licence v2.0. A 30-day trial is available on request from sales@zyvor.dev; production and any other use needs a paid Order.
-</p>
+Run virtual machines with [FluxVM](https://github.com/zyvorai/zyvor-fluxvm), manage them through Kubernetes with [Kairon](https://github.com/zyvorai/zyvor-kairon), and schedule GPU workloads with [Gryvia](https://github.com/zyvorai/zyvor-gryvia). Moving an existing fleet? Start with [Transiva](https://github.com/zyvorai/zyvor-transiva) to plan your migration.
 
-## Licence, in plain words
+Zyvor AI Labs is a member of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/).
 
-Every Zyvor product is licensed under the **Zyvor Production Licence v2.0** ([SPDX `LicenseRef-Zyvor-Production-2.0`](https://github.com/zyvorai/veyron/blob/main/LICENSE)). You can read the source. You cannot run it for real work without paying.
+Our source is available under the **Zyvor Production Licence v2.0**. Contact sales for a 30-day lab evaluation. Evaluation and production use require a paid Order.
 
-| | What you may do | Cost |
-|---|---|---|
-| **Trial** | A 30-day trial per organization per product is available on request from sales@zyvor.dev, in a lab or test environment, with no real data and no customers. | A paid evaluation Order at no charge |
-| **Production** | Run it for any live business use: real data or users, a customer or partner environment, a paid product or service, SaaS, hosting, managed services, OEM, appliances, or internal business-critical systems. | **Paid Order required** |
-| **Not allowed** | Redistribute, resell, fork for production, publish a modified copy, strip notices, bypass or share licence keys, or split one deployment into several "tests". | Never |
+**[Explore FluxVM](https://github.com/zyvorai/zyvor-fluxvm)** · **[Request an evaluation](mailto:sales@zyvor.dev)**
 
-- **After 30 days** you must stop, or buy a licence, or get a written extension from us.
-- **Unlicensed production use** is billed at list price from the first day, with interest and costs, and ends your rights immediately. We may ask for a signed certification and audit your records.
-- **Older releases** that were published under Apache-2.0 or MIT stay under that license. Everything released under the Zyvor license is covered by it.
+<details>
+<summary>Licensing details</summary>
 
-**[Buy a license](https://zyvor.dev/buy)** &middot; **[Pricing](https://zyvor.dev/pricing)** &middot; **[sales@zyvor.dev](mailto:sales@zyvor.dev)**
+Each evaluation Order specifies the permitted use and end date. Production workloads require express authorization under the applicable Order. For an older release, see the LICENSE file shipped with that version.
 
-<p align="center">
-  <a href="https://github.com/zyvorai/zyvor-fluxvm"><img src="https://img.shields.io/badge/Star_FluxVM-0071e3?style=for-the-badge&logo=github&logoColor=white" alt="Star FluxVM"/></a>
-  <a href="#try-it"><img src="https://img.shields.io/badge/Try_it_in_60s-18181b?style=for-the-badge&logo=gnubash&logoColor=white" alt="Try it in 60 seconds"/></a>
-  <a href="https://zyvor.dev?utm_source=github&utm_medium=zyvorai_org"><img src="https://img.shields.io/badge/zyvor.dev-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="zyvor.dev"/></a>
-  <a href="https://zyvor.dev/contact?utm_source=github&utm_medium=zyvorai_org"><img src="https://img.shields.io/badge/Talk_to_us-0071e3?style=for-the-badge&logo=maildotru&logoColor=white" alt="Talk to us"/></a>
-  <a href="https://github.com/sponsors/zyvorai"><img src="https://img.shields.io/badge/Sponsor-18181b?style=for-the-badge&logo=githubsponsors&logoColor=ec6cb9" alt="Sponsor Zyvor"/></a>
-</p>
+[Full licence](https://github.com/zyvorai/veyron/blob/main/LICENSE) · [Pricing](https://zyvor.dev/pricing) · [Buy a licence](https://zyvor.dev/buy)
+
+</details>
 
 ## What we build
 
@@ -130,7 +115,7 @@ Every Zyvor product is licensed under the **Zyvor Production Licence v2.0** ([SP
 <sub>Also on the Mac: <a href="https://github.com/zyvorai/zyvor-macora">Macora</a> explains your network &middot; <a href="https://github.com/zyvorai/zyvor-nivora">Nivora</a> shows every connection per app &middot; <a href="https://github.com/zyvorai/zyvor-fluxvm">FluxVM</a> drives Virtualization.framework underneath.</sub>
 
 <a id="try-it"></a>
-## &#9889; Try it in 60 seconds
+## Run your first VM
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/terminal.svg?v=color3" width="88%" alt="Terminal demo: boot a VM with fluxctl, exec over vsock, schedule it with kaironctl and live-migrate it"/>
@@ -252,7 +237,7 @@ Install, try and read about every public Zyvor product. Full guide: https://zyvo
 <td width="33%" valign="top">
 
 ### &#128736; Builders
-Everything here is real, working source, not a crippled trial.
+Browse the source, read the documentation, and explore issues in each repository.
 - [Good first issues](https://github.com/search?q=org%3Azyvorai+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
 - Star a repo, open an issue, send a PR
 - Docs live on each repo's GitHub Pages
@@ -294,7 +279,7 @@ Kernel, Rust, Go, eBPF or Kubernetes nerd? We want to hear from you.
 </details>
 
 <p align="center">
-  <b>Pricing:</b> <a href="https://zyvor.dev/pricing">https://zyvor.dev/pricing</a> &middot; <b>Trial and buy:</b> <a href="https://zyvor.dev/buy">https://zyvor.dev/buy</a> (30-day trial key available)
+  <b>Pricing:</b> <a href="https://zyvor.dev/pricing">https://zyvor.dev/pricing</a> &middot; <b>Evaluations and orders:</b> <a href="https://zyvor.dev/buy">https://zyvor.dev/buy</a>
 </p>
 
 ---
