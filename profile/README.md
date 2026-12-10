@@ -10,14 +10,16 @@ Run virtual machines with [FluxVM](https://github.com/zyvorai/zyvor-fluxvm), man
 
 Zyvor AI Labs is a member of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/).
 
-Our source is available under the **Zyvor Production Licence v2.0**. Contact sales for a 30-day lab evaluation. Evaluation and production use require a paid Order.
+Our source-available projects use the **Zyvor Production Licence v2.0**. Contact sales for a 30-day lab evaluation. Evaluation and production use of those projects require a paid Order.
 
 **[Explore FluxVM](https://github.com/zyvorai/zyvor-fluxvm)** · **[Request an evaluation](mailto:sales@zyvor.dev)**
 
 <details>
 <summary>Licensing details</summary>
 
-Each evaluation Order specifies the permitted use and end date. Production workloads require express authorization under the applicable Order. For an older release, see the LICENSE file shipped with that version.
+Gryvia Apple ships as a notarized Mac app with private source. Its public repository lists the [30-day trial and commercial terms](https://github.com/zyvorai/gryvia-apple#trial-and-licence).
+
+For projects under the Zyvor Production Licence, each evaluation Order specifies the permitted use and end date. Production workloads require express authorization under the applicable Order. For an older release, see the LICENSE file shipped with that version.
 
 [Full licence](https://github.com/zyvorai/veyron/blob/main/LICENSE) · [Pricing](https://zyvor.dev/pricing) · [Buy a licence](https://zyvor.dev/buy)
 
@@ -59,7 +61,7 @@ Each evaluation Order specifies the permitted use and end date. Production workl
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/zyvorai/velora"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/cards/apple.svg?v=color3" width="100%" alt="Apple Silicon"/></a><br/>
-<a href="https://github.com/zyvorai/velora"><b>Velora</b></a> &middot; <a href="https://github.com/zyvorai/zyvor-gryvia-apple">Gryvia for Apple</a> &middot; <a href="https://github.com/zyvorai/zyvor-macora">Macora</a> &middot; <a href="https://github.com/zyvorai/zyvor-nivora">Nivora</a>
+<a href="https://github.com/zyvorai/velora"><b>Velora</b></a> &middot; <a href="https://github.com/zyvorai/gryvia-apple">Gryvia Apple</a> &middot; <a href="https://github.com/zyvorai/zyvor-macora">Macora</a> &middot; <a href="https://github.com/zyvorai/zyvor-nivora">Nivora</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://zyvorai.github.io/zyvor-argus-site/"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/cards/assurance.svg?v=color3" width="100%" alt="Assurance"/></a><br/>
@@ -92,8 +94,8 @@ Each evaluation Order specifies the permitted use and end date. Production workl
 <td valign="top">VMs, models and clusters on your Mac. Debian, Ubuntu and macOS guests on Apple's Virtualization.framework, a Console &amp; Command channel over vsock, local MLX models behind an OpenAI-compatible gateway, k3s and a fleet of Macs. <a href="https://zyvorai.github.io/velora/">Site &rarr;</a></td>
 </tr>
 <tr>
-<td width="24%" valign="top"><a href="https://github.com/zyvorai/zyvor-gryvia-apple"><b>Gryvia for Apple</b></a> <sub>Swift &middot; Python</sub><br/><a href="https://github.com/zyvorai/zyvor-gryvia-apple/stargazers"><img src="https://img.shields.io/github/stars/zyvorai/zyvor-gryvia-apple?style=flat-square&label=stars&labelColor=18181b&color=0071e3" alt="Gryvia for Apple stars"/></a></td>
-<td valign="top">Your Macs, scheduled. A multi-tenant control plane for Apple Silicon fleets: admission against each Mac's unified-memory budget, quotas, live GPU cores, a model workbench and signed provenance. <a href="https://zyvorai.github.io/zyvor-gryvia-apple/">Docs &rarr;</a></td>
+<td width="24%" valign="top"><a href="https://github.com/zyvorai/gryvia-apple"><b>Gryvia Apple</b></a> <sub>macOS 15+ &middot; Apple silicon</sub><br/><a href="https://github.com/zyvorai/gryvia-apple/stargazers"><img src="https://img.shields.io/github/stars/zyvorai/gryvia-apple?style=flat-square&label=stars&labelColor=18181b&color=0071e3" alt="Gryvia Apple stars"/></a></td>
+<td valign="top">Schedule jobs within each Mac’s unified-memory budget, set quotas by tenant, and let a Mac yield when its owner returns. Start with one Apple silicon Mac. <a href="https://github.com/zyvorai/gryvia-apple/blob/main/docs/GETTING-STARTED.md">Getting started &rarr;</a></td>
 </tr>
 </table>
 
@@ -106,8 +108,8 @@ Each evaluation Order specifies the permitted use and end date. Production workl
 <a href="https://github.com/zyvorai/velora"><b>Velora</b></a>: VMs, models and clusters on your Mac. <a href="https://github.com/zyvorai/velora/releases/latest">Download &rarr;</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://zyvorai.github.io/zyvor-gryvia-apple/demo/"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/apple/gryvia-live.jpg?v=apple1" width="100%" alt="Gryvia for Apple live view: scheduling jobs across Macs by unified memory. Simulated demo fleet."/></a><br/>
-<a href="https://github.com/zyvorai/zyvor-gryvia-apple"><b>Gryvia for Apple</b></a>: your Macs, scheduled. <sub>Screenshot of the simulated demo fleet.</sub> <a href="https://zyvorai.github.io/zyvor-gryvia-apple/demo/">Live demo &rarr;</a>
+<a href="https://github.com/zyvorai/gryvia-apple#screenshots"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/apple/gryvia-live.jpg?v=apple1" width="100%" alt="Gryvia Apple live view: scheduling jobs across Macs by unified memory. Simulated demo fleet."/></a><br/>
+<a href="https://github.com/zyvorai/gryvia-apple"><b>Gryvia Apple</b></a>: <sub>Simulated fleet shown.</sub> <a href="https://github.com/zyvorai/gryvia-apple#screenshots">View screenshots &rarr;</a>
 </td>
 </tr>
 </table>
@@ -162,7 +164,7 @@ Install, try and read about every public Zyvor product. Full guide: https://zyvo
 | [Duvora](https://zyvor.dev/duvora) | Build from source | - | [zyvor-duvora](https://github.com/zyvorai/zyvor-duvora) |
 | [FluxVM](https://zyvor.dev/fluxvm) | Build from source | [Open](https://zyvorai.github.io/zyvor-fluxvm/) | [zyvor-fluxvm](https://github.com/zyvorai/zyvor-fluxvm) |
 | [Gryvia](https://zyvor.dev/gryvia) | Build from source | [Open](https://zyvorai.github.io/zyvor-gryvia/) | [zyvor-gryvia](https://github.com/zyvorai/zyvor-gryvia) |
-| [Gryvia for Apple Silicon](https://zyvor.dev/gryvia-apple) | See the README | [Open](https://zyvorai.github.io/zyvor-gryvia-apple/) | [zyvor-gryvia-apple](https://github.com/zyvorai/zyvor-gryvia-apple) |
+| [Gryvia Apple](https://zyvorai.github.io/gryvia-apple/) | [Download for macOS 15+ on Apple silicon](https://github.com/zyvorai/gryvia-apple/releases) | [Getting started](https://github.com/zyvorai/gryvia-apple/blob/main/docs/GETTING-STARTED.md) | [Public docs and releases](https://github.com/zyvorai/gryvia-apple) |
 | [GuestKit](https://zyvor.dev/guestkit) | See the README | [Open](https://zyvorai.github.io/zyvor-guestkit/) | [zyvor-guestkit](https://github.com/zyvorai/zyvor-guestkit) |
 | [h2kvm](https://zyvor.dev/h2kvm) | See the README | [Open](https://zyvorai.github.io/zyvor-h2kvm/) | [zyvor-h2kvm](https://github.com/zyvorai/zyvor-h2kvm) |
 | [Haven](https://zyvor.dev/haven) | Helm chart | [Open](https://zyvorai.github.io/zyvor-haven/) | [zyvor-haven](https://github.com/zyvorai/zyvor-haven) |
