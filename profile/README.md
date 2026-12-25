@@ -197,10 +197,10 @@ Install, try and read about every public Zyvor product. Full guide: https://zyvo
 | [Veyron](https://zyvor.dev/veyron) | Build from source | [Open](https://zyvorai.github.io/veyron/) | [veyron](https://github.com/zyvorai/veyron) |
 | [Vytrix](https://zyvor.dev/vytrix) | Build from source | [Open](https://zyvorai.github.io/zyvor-vytrix/) | [zyvor-vytrix](https://github.com/zyvorai/zyvor-vytrix) |
 | [Yard](https://zyvor.dev/yard) | Build from source | [Open](https://zyvorai.github.io/yard/) | [yard](https://github.com/zyvorai/yard) |
-| [Zeus OS](https://zyvor.dev/zeus-os) | Release download | [Open](https://zyvorai.github.io/zeus-os/) | [zeus-os](https://github.com/zyvorai/zeus-os) |
 | [Zoreon](https://zyvor.dev/zoreon) | Build from source | [Open](https://zyvorai.github.io/zoreon/) | [zoreon](https://github.com/zyvorai/zoreon) |
 | [Zorvia](https://zyvor.dev/zorvia) | See the README | [Open](https://zyvorai.github.io/zyvor-zorvia/) | [zyvor-zorvia](https://github.com/zyvorai/zyvor-zorvia) |
 | [Zyntra](https://zyvor.dev/zyntra) | Container images and downloads | [Open](https://zyvorai.github.io/zyvor-zyntra-site/) | [downloads](https://zyvorai.github.io/zyvor-zyntra-site/) |
+| [Zyrion](https://zyvor.dev/zyrion) | See the README | [Open](https://zyvorai.github.io/zyvor-zyrion-site/) | [zyvor-zyrion-site](https://github.com/zyvorai/zyvor-zyrion-site) |
 | [ZySign](https://zyvor.dev/zysign) | See the README | - | [zysign](https://github.com/zyvorai/zysign) |
 | [Zyvor Argus](https://zyvor.dev/zyvor-argus) | Container images and downloads | [Open](https://zyvorai.github.io/zyvor-argus-site/) | [downloads](https://zyvorai.github.io/zyvor-argus-site/) |
 | [Zyvor Campus](https://zyvor.dev/zyvor-campus) | See the README | [Open](https://zyvorai.github.io/zyvor-campus-site/) | [zyvor-campus-site](https://github.com/zyvorai/zyvor-campus-site) |
