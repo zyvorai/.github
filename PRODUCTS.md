@@ -55,7 +55,7 @@ Install, live site and repository for every public product. Full guide: <https:/
 | [ZySign](https://zyvor.dev/zysign) | See the README | - | [zysign](https://github.com/zyvorai/zysign) |
 | [Zyvor Argus](https://zyvor.dev/zyvor-argus) | Container images and downloads | [Open](https://zyvorai.github.io/zyvor-argus-site/) | [downloads](https://zyvorai.github.io/zyvor-argus-site/) |
 | [Zyvor Campus](https://zyvor.dev/zyvor-campus) | See the README | [Open](https://zyvorai.github.io/zyvor-campus-site/) | [zyvor-campus-site](https://github.com/zyvorai/zyvor-campus-site) |
-| [Zyvor Fabric](https://zyvor.dev/zyvor-fabric) | See the README | [Open](https://zyvorai.github.io/zyvorai-fabric/) | [zyvorai-fabric](https://github.com/zyvorai/zyvorai-fabric) |
+| [Sentra](https://zyvor.dev/sentra) | See the README | [Open](https://zyvorai.github.io/sentra/) | [sentra](https://github.com/zyvorai/sentra) |
 | [Zyvor Fleet](https://zyvor.dev/zyvor-fleet) | Build from source | [Open](https://zyvorai.github.io/zyvorai-fleet/) | [zyvorai-fleet](https://github.com/zyvorai/zyvorai-fleet) |
 | [Zyvor Imaging](https://zyvor.dev/zyvor-imaging) | See the README | [Open](https://zyvorai.github.io/zyvor-imaging-site/) | [zyvor-imaging-site](https://github.com/zyvorai/zyvor-imaging-site) |
 | [Zyvor Janus](https://zyvor.dev/zyvor-janus) | Build from source | - | [janus](https://github.com/zyvorai/janus) |

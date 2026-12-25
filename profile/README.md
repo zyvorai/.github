@@ -6,13 +6,13 @@
 </picture>
 
 <p align="center">
-  <b>74 products</b> across virtualization, Kubernetes, migration, eBPF, AI, edge and the Mac.
+  <b>73 products</b> across virtualization, Kubernetes, migration, eBPF, AI, edge and the Mac.
 </p>
 
 <p align="center">
   <a href="#apple-silicon"><b>Apple silicon</b></a> &nbsp;·&nbsp;
   <a href="#the-platform"><b>Platform</b></a> &nbsp;·&nbsp;
-  <a href="#everything-we-build"><b>All 74 products</b></a> &nbsp;·&nbsp;
+  <a href="#everything-we-build"><b>All 73 products</b></a> &nbsp;·&nbsp;
   <a href="https://zyvor.dev?utm_source=github&amp;utm_medium=zyvorai_org"><b>zyvor.dev</b></a>
 </p>
 
@@ -61,7 +61,7 @@
 <br>
 <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/machina.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/zyvor-machina"><b>Machina</b></a><br><sub>Private cloud on KVM</sub><br clear="left">
 <br>
-<img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/fabric.svg" width="34" align="left" alt=""><a href="https://zyvorai.github.io/zyvorai-fabric/"><b>Fabric</b></a><br><sub>VMs, networking and storage in one daemon</sub><br clear="left">
+<img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/sentra.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/sentra"><b>Sentra</b></a><br><sub>AI agents in sealed microVM sandboxes, on your own private cloud</sub><br clear="left">
 <br>
 <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/aether.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/Aether"><b>Aether</b></a><br><sub>One YAML spec for Podman, Kubernetes and KubeVirt</sub><br clear="left">
 <br>
@@ -176,8 +176,6 @@
 <td width="55%" valign="middle">
 
 <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/gryvia.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/zyvor-gryvia"><b>Gryvia</b></a><br><sub>GPU platform for Kubernetes</sub><br clear="left">
-<br>
-<img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/sentra.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/sentra"><b>Sentra</b></a><br><sub>Run AI agents in sealed microVM sandboxes</sub><br clear="left">
 <br>
 <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/janus.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/janus"><b>Janus</b></a><br><sub>GPU scheduling simulator</sub><br clear="left">
 <br>
