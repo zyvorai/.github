@@ -309,5 +309,5 @@ Most Zyvor infrastructure projects are source-available under the **Zyvor Produc
 </p>
 
 <p align="center">
-  <sub><a href="https://zyvor.dev/pricing">Pricing</a> &nbsp;·&nbsp; <a href="https://github.com/sponsors/zyvorai">Sponsor</a> &nbsp;·&nbsp; <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a> &nbsp;·&nbsp; Join us: <a href="mailto:zyvorailabs@gmail.com">zyvorailabs@gmail.com</a></sub>
+  <sub><a href="https://zyvor.dev/pricing">Pricing</a> &nbsp;·&nbsp; <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a> &nbsp;·&nbsp; Join us: <a href="mailto:zyvorailabs@gmail.com">zyvorailabs@gmail.com</a></sub>
 </p>
