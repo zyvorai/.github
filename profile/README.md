@@ -287,7 +287,7 @@
 <br>
 <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/nourish.svg" width="34" align="left" alt=""><a href="https://zyvorai.github.io/zyvor-nourish-site/"><b>Nourish</b></a><br><sub>Community nutrition</sub><br clear="left">
 <br>
-<img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/vayora.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/vayora"><b>Vayora</b></a><br><sub>Open-source payments platform for India</sub><br clear="left">
+<img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/vayora.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/vayora"><b>Vayora</b></a><br><sub>Source-available payments platform for India</sub><br clear="left">
 <br>
 <img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/v3/icons/zoreon.svg" width="34" align="left" alt=""><a href="https://github.com/zyvorai/zoreon"><b>Zoreon</b></a><br><sub>Operations chat</sub><br clear="left">
 
