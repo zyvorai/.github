@@ -2,7 +2,7 @@
 
 GitHub shows this content on **[github.com/zyvorai](https://github.com/zyvorai)** when published to the **`zyvorai/.github`** repository as `profile/README.md`.
 
-This is **separate** from **[zyvorai/hypersdk](https://github.com/zyvorai/hypersdk)** `README.md`, which stays technical.
+This is **separate** from **[zyvorai/zyvor-transiva](https://github.com/zyvorai/zyvor-transiva)** `README.md`, which stays technical.
 
 ## Publish
 
